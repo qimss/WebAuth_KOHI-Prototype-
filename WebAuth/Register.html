@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar — KOHI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+        <path class="steam s1" d="M14 14C14 11 17 11 17 8C17 5 14 5 14 2" stroke="#E0B876" stroke-width="1.6" stroke-linecap="round"/>
+        <path class="steam s2" d="M23 14C23 11 26 11 26 8C26 5 23 5 23 2" stroke="#E0B876" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M8 18h22v6a11 11 0 0 1-11 11 11 11 0 0 1-11-11v-6z" fill="#2E2019"/>
+        <path d="M30 20h3a4.2 4.2 0 0 1 0 8.4h-3" stroke="#C08A3E" stroke-width="1.6" fill="none"/>
+        <rect x="6" y="35" width="26" height="2.4" rx="1.2" fill="#C08A3E"/>
+      </svg>
+    </div>
+    <div class="wordmark">KOHI</div>
+    <div class="tagline">Kopi Ekspor Nusantara</div>
+  </div>
+
+  <main class="card">
+    <p class="eyebrow">Portal Mitra — Daftar</p>
+    <h1>Buat akun mitra</h1>
+    <p class="subtext">Daftar untuk mulai mengakses portal pemesanan dan komunikasi kopi.</p>
+    <div class="roast-divider" aria-hidden="true"></div>
+
+    <form id="registerForm">
+      <div class="field">
+        <label for="username">Nama pengguna</label>
+        <input type="text" id="username" name="username" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="password">Kata sandi</label>
+        <input type="password" id="password" name="password" autocomplete="new-password" required>
+      </div>
+      <button type="submit" class="btn-primary" id="submitBtn">Daftar</button>
+      <p id="error" class="error-msg" role="alert" aria-live="polite"></p>
+    </form>
+
+    <p class="switch-link">Sudah punya akun? <a href="Login.html">Masuk di sini</a></p>
+  </main>
+
+  <p class="brand-footer">KOHI — Portal Mitra Ekspor Kopi</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

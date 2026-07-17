@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasbor — KOHI</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { padding-top: 90px; }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wordmark-small">KOHI</div>
+    <button class="btn-ghost" id="logoutBtn" onclick="logout()">Keluar</button>
+  </div>
+
+  <main class="card">
+    <p class="eyebrow">Portal Mitra — Dasbor</p>
+    <h1>Selamat datang kembali</h1>
+    <p class="subtext">Anda berhasil masuk ke portal mitra ekspor kopi.</p>
+    <div class="roast-divider" aria-hidden="true"></div>
+
+    <div class="status-row">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span class="status-text">Sesi aktif</span>
+    </div>
+
+    <div class="empty-note">
+      Fitur pemesanan dan pesan pembeli akan muncul di sini setelah portal ini dikembangkan lebih lanjut.
+    </div>
+
+    <p id="error" class="error-msg" role="alert" aria-live="polite"></p>
+  </main>
+
+  <p class="brand-footer">KOHI — Portal Mitra Ekspor Kopi</p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
